@@ -10,8 +10,10 @@
         4. Shortcut: **`Ctrl + O`**
 3. File Lock: A lock file with a .lock extension is created alongside your database file to prevent it from being opened by multiple instances simultaneously, ensuring data integrity.
 4. Configuration Directory
-    - Mac: `/home/.config/YTX/` (Show hidden folders: **`cmd + shift + .`**)
-    - Win: `\usr\AppData\Local\YTX`
+    - QStandardPaths::AppConfigLocation
+    - Mac: `~/Library/Preferences/<APPNAME>` (Show hidden folders: **`cmd + shift + .`**)
+    - Win: `C:/Users/<USER>/AppData/Local/<APPNAME>`
+    - Linux: `~/.config/<APPNAME>`
 
 ## Actions
 
